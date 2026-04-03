@@ -1,0 +1,86 @@
+<style>
+  .container{
+    display: grid;
+    grid-template-rows: 1fr 3fr 1fr;
+  }
+
+  .header{
+    background-color:skyblue;
+    padding: 5px;
+
+  }
+
+  .footer{
+    background-color: rgb(170, 110, 55);
+    padding: 5px;
+  }
+  .middle{
+    background-color: black;
+    color: white;
+    padding: 5px;
+
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+  }
+
+  .one{
+    background-color: brown;
+    margin: 5px;
+  }
+
+  .two{
+    background-color: orangered;
+    margin: 5px;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+  }
+
+  .last{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: yellow;
+    margin: 5px;
+  }
+
+  .three{
+    margin: 2px;
+    border: 2px;
+    color: black;
+    padding: 5px;
+    gap:3px
+  }
+  .four{
+    
+
+  }
+  
+</style> 
+  
+ 
+ <div class="container">
+    <div class="header">Header</div>
+    <div class="middle">
+      
+      <div class="one">
+                Aside
+      </div>
+      <div class="two">
+        <div class="four">Article</div>
+        <div class="last">
+          <div class="three">
+image
+        </div>
+        <div class="three">
+image
+        </div>
+        <div class="three">
+image
+        </div>
+        </div>
+        
+      </div>
+    
+    </div>
+    <div class="footer">Footer</div>
+</div>
+ 
